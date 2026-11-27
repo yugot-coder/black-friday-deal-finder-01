@@ -1,8 +1,8 @@
 # Friday Scout — Real Black Friday Deals
 
-[![make.fun competition](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/c/black-friday-deal-finder-01)
-[![make.fun rank](https://make.fun/badge/black-friday-deal-finder-01/yugot-coder/black-friday-deal-finder-01.svg/rank.svg)](https://make.fun/c/black-friday-deal-finder-01)
-[![make.fun reward](https://make.fun/badge/black-friday-deal-finder-01/yugot-coder/black-friday-deal-finder-01.svg/reward.svg)](https://make.fun/c/black-friday-deal-finder-01)
+[![make.fun · black-friday-deal-finder-01](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/yugot-coder/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/yugot-coder/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01?utm_source=github&utm_medium=readme&utm_campaign=black-friday-deal-finder-01)
 
 Friday Scout is a static Black Friday / Cyber Monday deal finder. Every deal on it was found and checked on 27 Nov 2026: each card shows the product, the store, a link to the product at that store, the sale price, the usual price, the discount (computed from the two prices), when the price was checked and where it was read — plus an honest verdict on whether it is really a deal (new low, strong deal, routine sale, or inflated).
 
